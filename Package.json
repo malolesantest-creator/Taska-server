@@ -1,0 +1,13 @@
+
+
+{
+"name": "taska-server",
+"version": "1.0.0",
+"main": "Serveur.js",
+"scripts": {
+"start": "node Serveur.js"
+},
+"dependencies": {
+"express": "^4.18.2"
+}
+}
